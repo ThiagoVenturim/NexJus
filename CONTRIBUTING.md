@@ -1,4 +1,4 @@
-# Como contribuir com acompanhamento_de_np
+# Como contribuir com NexJus
 
 Obrigado pela ajuda.
 
