@@ -1,9 +1,9 @@
-# Referencias e diferencial do acompanhamento_de_np
+# Referencias e diferencial do NexJus
 
 Projetos e servicos parecidos (open source e privados), o diferencial do nosso e o que melhorar com base neles. Pesquisa de 2026-11-08; verifique cada fonte antes de usar.
 
 ## Contexto
-O acompanhamento_de_np e uma extensao Chrome MV3 (mais backend opcional, servidor MCP e skills) para apoiar advogados: le paginas que o usuario abriu (Senatran/RENAINF/Detran, PJe/eSAJ/Projudi) e usa a API publica DataJud. Nunca burla captcha.
+O NexJus e uma extensao Chrome MV3 (mais backend opcional, servidor MCP e skills) para apoiar advogados: le paginas que o usuario abriu (Senatran/RENAINF/Detran, PJe/eSAJ/Projudi) e usa a API publica DataJud. Nunca burla captcha.
 
 ## Parecidos
 
