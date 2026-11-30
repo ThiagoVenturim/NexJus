@@ -3,7 +3,7 @@
 ## Como reportar uma vulnerabilidade
 
 Nao abra uma issue publica. Reporte de forma privada pelo
-[reporte privado de vulnerabilidades do GitHub](https://github.com/ThiagoVenturim/acompanhamento_de_np/security/advisories/new)
+[reporte privado de vulnerabilidades do GitHub](https://github.com/ThiagoVenturim/NexJus/security/advisories/new)
 (aba Security, "Report a vulnerability").
 
 Informe o que e afetado, como reproduzir e o impacto esperado. A resposta vem em
